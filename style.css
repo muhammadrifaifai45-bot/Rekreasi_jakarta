@@ -210,6 +210,22 @@ body {
     padding: 80px 5%;
 }
 
+/* kelas pembungkus bagian foto agar ukuran sesuai dan proposional mengikuti layar dekstop */
+.tentang-bagianatas{
+    max-width: 1180px;
+    margin: 0 auto;
+}
+
+.tentang-foto{
+    display: flex;
+    align-items: flex-start;
+    /* jarak anatar elemt di atas foto agar proposional */
+    gap: 56px;
+    margin-bottom: 48px;
+}
+
+
+
 
 
 
