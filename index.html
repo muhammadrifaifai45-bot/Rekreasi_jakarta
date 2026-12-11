@@ -5,7 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rekreasi Jakarta -Ats Universitas Negeri Jakarta</title>
 
-    <!-- mengambil cdn untuk font poppins dan jakarta sans serta memakai external css -->
+    <!-- mengambil cdn untuk font poppins dan jakarta sans serta memakai external css karena menggunakan font jakarta sans dan poppins dengan refrensi dari dribble ui design-->
     <link rel="stylesheet" href="style.css">
     
     <link rel="preconnect" href="https://googleapis.com">
@@ -13,6 +13,35 @@
     <link rel="preconnect" href="https://googleapis.com" rel="stylesheet">
 </head>
 <body>
+    <header id="home" class="hero-section">
 
+        <div class="hero-gradient-overlay"></div>
+
+        <div class="pembungkus-header">
+            <div class="brand">
+                <!-- judul atau brand pada bagian jakarta menggunakan span agar warna pada bran tagline jakarta nya itu berbeda -->
+                <a href="#home">Ruang Gerak <span>Jakarta</span></a>
+          </div>
+
+          <div class="navbar-efek-glass">
+            <ul class="navbar-link">
+                <!-- mengambil id dari section atau page agar bisa di klik dan redirect ke section yang di inginkan -->
+                <li><a href="#Tentang">Tentang</a></li>
+                <li><a href="#Tentang">Manfaat</a></li>
+                <li><a href="#Tentang">Tentang</a></li>
+                <li>
+                    <!-- navbar location dengan icon menggunakan svg agar ukuran nya pas tingi dan panjang nya menggunakan width dan heighth -->
+                    <a href="#TemukanRuangRekreasiTerdekat" class="nabar-icon-lokasi">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentCollor" stroke-width="2">
+                            <polygon points="3 11  22 2 13 21 11 13 3 11"></polygon>
+                        </svg>
+
+                        <span>Ruang Rekreasi</span>
+                    </a>
+                </li>
+            </ul>
+          </div>
+        </div>
+    </header>
 </body>
 </html>
