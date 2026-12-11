@@ -203,6 +203,12 @@ body {
     color: #006569;
 }
 
+/* styling bagian tentangberisi foto dan lain lain */
+.bagian-tentan{
+    /* bg putih serta paddig jarak agar seluruh section memiliki posisi yang proposional */
+    background-color: #FFFFFF;
+    padding: 80px 5%;
+}
 
 
 
