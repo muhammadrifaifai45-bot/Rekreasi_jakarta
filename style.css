@@ -1,5 +1,211 @@
-body {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+@import url('https://googleapis.com');
+
+
+html {
+  /* agar keseluruhan struyktur kerangka di html saat di scroll smoth dan tidak kaku */
+  scroll-behavior: smooth;
 }
+    
+*{
+     /* agar menyesuaikan isinya agar enak di pandang  */
+  margin: 0;
+  padding: 0;
+  /* agar lebar setiap elemnt design enak di lihat  ; */
+  box-sizing: border-box;
+}
+body {
+  /* mendeklattrasikan font Poppins agar terpanggil di html dan styling disini  */
+  font-family: "Poppins", sans-serif;
+  /* menggunakan background color putih */
+  background-color: #ffff;
+  overflow-x: hidden;
+}
+
+/* untuk styling bagian hero section atau bagian pembuka */
+.hero-section {
+  position: relative;
+  width: 100%;
+  min-height: 100vh;
+  background-image: url(runcuy.jpg);
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 28px 5% 60px 5%;
+}
+
+/* gradient ini agar sebelum menyambung ke bagian section akan ada gradient berbayang warna putih */
+.hero-gradient {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* ada rgb karna untuk memunculkan gradient nya dan format warna putih (ffffff) 100% agar ya mendominasi */
+  background: linear-gradient(
+    to bottom,
+    rgba(0, 0, 0, 0.12) 0%,  
+    rgba(0, 0, 0, 0.18) 65%,
+    rgba(255, 255, 255, 0.85) 93%,
+    #ffffff 100%
+  );
+  
+  z-index: 1;
+}
+
+/* untuk pembungkus fitur navbar  agar posisinya relativ dan di tengah*/
+.pembungkus-header{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    align-items: center;
+    width: 100%;
+    min-height: 56px;
+}
+
+/* untuk brand di kiri atas untuk styling paragraph atau font nya  */
+.brand a{
+    font-family:  'Plus Jakarta Sans', 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 22px;
+    color: #ffff;
+    text-decoration: none;
+    text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+/* Untuk styling  tulisan jakarta pada brand nya */
+.brand span{
+    font-family: 'Plus Jakarta Sans', 'Poppins', sans-serif;
+    color: #006569;
+    font-weight: 700;
+}
+
+/* untuk navbar agar ada efek glass */
+.navbar-efek-glass{
+    margin: 0 auto;
+    left: 50%;
+    background-color: rgbga(255, 255, 255, 0.22);
+    /* agar ada efej blur dengan radius sesuai isinya */
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    /* untuk membuat garis pembungkusnya */
+    border: 1px solid rgba(255, 255, 255,0.45);
+    /* agar terdapat lengkungan sesuai dengan radius */
+    border-radius: 50px;
+    padding: 16px 48px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+}
+
+/* styling bagian dalam navbar header untuk tulisan nya  pembungkusnya*/
+.navbar-link{
+    /* agar dekorasi list nya hilang */
+    list-style: none;
+    /* agar display nya ketengah dan menyesuaikan */
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+/* inti untuk bacaan atau struktur a nya mulai dari font dan lain lain */
+.navbar-link a{
+    font-family: 'Poppins', sans-serif;
+    /* ketebalan font */
+    font-weight: 500;
+    /* uk font */
+    font-size: 15px;
+    color: #ffff;
+    /* menghilangkan garis bawah yang berkaitan dengan link section nhya upperline  */
+    text-decoration: none;
+    /* agar memunculkan text-shadow berbayang */
+    text-shadow: 0 1px 4px rgba(0, 0, 0, 0.15);
+    /* agar ada transtion yang halus */
+    transition: opacity 0.25s ease;
+}
+
+/* styling agar di klik ada efek semacam hover */
+.navbar-link a:hover{
+    opacity: 0.8;
+}
+ 
+/* agar ikon lokasi nya proposional enak di lihat */
+.nabar-icon-lokasi{
+    display: inline-flex;
+    align-items: center;
+    /* agar ada jarak antara element icon dan bacaan a nya */
+    gap: 8px;
+    padding-left: 16px;
+    /* agar ada pembatas di kiri  sebelum navbar tersebut atau di class navbar link a ini menjadi sebuah garis lurus */
+    border-left: 1px solid rgba(255, 255, 255, 0.35);
+}
+
+
+/* untuk bagian bawah navbar bbagian inti hero page awalan */
+.bagian-utama-heropage{
+    position: relative;
+    z-index: 2;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    flex: 1;
+    margin-top: 48px;
+}
+
+/* untuk mengatur posisi font dan bagian kanan hero page */
+.font-kananhero{
+    align-self: flex-end;
+    max-width: 440px;
+    text-align: left;
+}
+
+.deskripsikanan{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  line-height: 1.45;
+  color: #FFFFFF;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+  margin-bottom: 20px;
+}
+
+.tomboltemukanlokasi{
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background-color: #FFFFFF;
+  color: #0F172A;
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 16px;
+  text-decoration: none;
+  padding: 10px 28px;
+  border-radius: 50px;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* untuk stuyling bagian kiri bawah */
+.bagianutama-kiri{
+    align-self: flex-start;
+    margin-top: 40px;
+}
+
+.text-taglineutama{
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 700;
+  font-size: 38px;
+  line-height: 1.2;
+  color: #FFDD00;
+  text-shadow: 0 2px 10px rgba(0, 0, 0, 0.25);
+}
+
+.text-taglineutama span{
+    color: #006569;
+}
+
+
+
+
+
+
+
