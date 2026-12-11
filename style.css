@@ -216,7 +216,7 @@ body {
     margin: 0 auto;
 }
 
-.tentang-foto{
+.tentang-atas{
     display: flex;
     align-items: flex-start;
     /* jarak anatar elemt di atas foto agar proposional */
@@ -224,6 +224,164 @@ body {
     margin-bottom: 48px;
 }
 
+/* posisi kotak penyimpan foto */
+.tentang-foto{
+    flex: 1.05;
+}
+
+/* styling inti foto */
+.foto-tentang{
+  width: 100%;
+  height: 540px;
+  object-fit: cover;
+  border-radius: 32px;
+  /* agar ada efek bayangan */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.12);
+  display: block;
+}
+
+/* agar posisi kanan pada tentang page yang berisi banyak bacaan sesuai dan proposional enak di lihat dan di atur dengan mudah */
+.tentang-info-kanan-box{
+    flex: 1;
+    padding-top: 8px;
+}
+
+/* styling judul kanan agar sesuai dan enak tidak flat */
+.judul-tentang{
+    /* mengambil font yang tersedia sesuai dengan cdn tadi */
+    font-family: 'Plus jakarta sans', sans-serif;
+    /* ketebalan */
+    font-weight: 500;
+    font-size: 24px;
+    /* seluruh format warna di ambil dari collor palete */
+    color: #0F127A;
+    margin-bottom: 20px;
+}
+
+/* untukbagian judul yang sama seperti di atas namun pada bagian jakarta di kasih span agar bisa styling warna sendiri */
+.judul-tentang span{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    /* size ukuran nya beda agar lebih menonjol jakarta nya agar terlihat enak di pandang */
+    font-size: 25px;
+    /* warna yang beda hijau telur asinb seperti dan terinspirasi dari almamater unj */
+    color: #006569;
+}
+
+
+/* untuk p yaitu paragparh */
+.paragraf-tentang{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 16px;
+    /* jarak antar line agar enak di pandang dan tidak menumpuk */
+    line-height: 1.65;
+}
+/* untuk nores kuning */
+.paragraf-tentang mark {
+  background-color: #FFDD00;
+  color: #0F172A;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+/* pada bagian angka yang ada simbol statistik + */
+.kelompok-statisdata {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* seperti yang di jelaskan agar 2 item berjarak ke bawah dan satu di atas nya seperti menumpuk namun tetap jelas */
+.kelompok-statisdata {
+  display: flex;
+  flex-direction: column;
+  gap: 28px;
+}
+
+/* pada bagian angka nya */
+.angka-besar {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  /* sengaja di besarkan karena untuk menguatkan */
+  font-size: 62px;
+  /* jarak */
+  line-height: 1.1;
+  color: #0F172A;
+  margin-bottom: 6px;
+}
+
+/* color ikon statis + sengaja di bedakan dan dibuat span */
+.angka-besar span {
+  color: #006569;
+}
+
+/* untuk keterangan angka */
+.keterangan-angka {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  /* font size 14 karena ini merupakan paragraph */
+  font-size: 14px;
+  line-height: 1.5;
+  color: #0F172A;
+}
+
+/* bagian komentar serta qoutes dari instansi dan universitas di bawah bagian tentang page hanya di ketik satu setiap class nya karena 2 qoute itu classnya sama */
+.tentang-bawah-pesan{
+    display: flex;
+    /* agar ada jarak di antara 2 box jarang samping berjejer */
+    gap: 24px;
+}
+
+/* class pembungkus pesan masing masing instansi */
+.komentar-pesan{
+    flex: 1;
+    /* agar bacgkround nya tidak nyatu sama warna dasar page */
+    background-color: #ededed;
+    /* agar proposional */
+    padding: 24px 28px;
+    border-radius: 22px;
+}
+
+/* untuk icon profile instansi dan nama instasi yang melakukan komen dan mengisi qoute */
+.kartu-pesan{
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    /* untuk melakukan styling agar memberi jarak agar proposional */
+    padding-bottom: 12px;
+    margin-bottom: 14px;
+    /* agar menghasilkan warna garis yang solid */
+    border-bottom: 1px solid #94A3B8;
+}
+/* untuk mengatur profile foto */
+.icon-logo-univ-instansi{
+    width: 32px;
+    height: 32px;
+    /* agar menjadi elispe bulat untuk icon profilemaka border radiun harus di pakai */
+    border-radius: 50%;
+    /* agar object icon enak dilihat bentuknya */
+    object-fit: cover;
+    background-color: #FFFFFF;
+}
+
+
+/* untuk pesan inti  */
+.isi-pesa{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    line-height:  1.6;
+    color: #0F172A;
+}
+
+/* untuk nama akun */
+.nama-akun{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 500;
+    font-size: 14px;
+    color: #0F172A;
+}
 
 
 
