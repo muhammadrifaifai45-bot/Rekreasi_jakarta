@@ -226,12 +226,15 @@ body {
 
 /* posisi kotak penyimpan foto */
 .tentang-foto{
-    flex: 1.05;
+    flex: 1;
+    min-width: 0;
 }
+
 
 /* styling inti foto */
 .foto-tentang{
   width: 100%;
+  max-width: 100%;
   height: 540px;
   object-fit: cover;
   border-radius: 32px;
@@ -243,6 +246,7 @@ body {
 /* agar posisi kanan pada tentang page yang berisi banyak bacaan sesuai dan proposional enak di lihat dan di atur dengan mudah */
 .tentang-info-kanan-box{
     flex: 1;
+    min-width: 0;
     padding-top: 8px;
 }
 
@@ -595,7 +599,7 @@ body {
   padding: 85px 5% 95px 5%;
 }
 
-untuk sebagai wadah lokasi utama */
+/* untuk sebagai wadah lokasi utama */ */
 .wadah-lokasi{
   max-width: 1180px;
   margin: 0 auto;
@@ -727,9 +731,13 @@ untuk sebagai wadah lokasi utama */
   padding: 56px 5% 44px 5%;
 }
 
+.footer-kiri{
+  flex: 1;
+}
+
 /* sebagai wadah pembungkus agar setiap elemnt berjarak dengan ukuran yang pas */
 .wadah-footer-akhir {
-  max-width: 1180px;
+  max-width: 1200 px;
   margin: 0 auto;
   display: flex;
   justify-content: space-between;
@@ -740,7 +748,7 @@ untuk sebagai wadah lokasi utama */
 .brand-footer {
   font-family: 'Plus Jakarta Sans', sans-serif;
   font-weight: 500;
-  font-size: 46px;
+  font-size: 40px;
   line-height: 1.15;
   color: #FFFFFF;
   margin-bottom: 18px;
@@ -779,21 +787,23 @@ untuk sebagai wadah lokasi utama */
 }
 /* footer bagian kanan */
 .footer-kanan {
+  flex: 1.8;
   display: flex;
+  justify-content: flex-end;
   gap: 64px;
   padding-top: 8px;
 }
 /* untuk tagline social media dan kolaborasi (judul) */
-.kolom-footer-link h3 {
+.kolom-footer-link h3, .kolom-daftarpembuat h3 {
   font-family: 'Poppins', sans-serif;
   font-weight: 700;
-  font-size: 18px;
+  font-size: 16px;
   color: #FFFFFF;
-  margin-bottom: 18px;
+  margin-bottom: 14px;
 }
 
-/* untuk isi dari masing masing footwe seperti sosmed(ig) dan kolaborasi (email dan no telfon) */
-.kolom-footer-link ul {
+/* untuk isi dari masing masing footwe seperti sosmed(ig) dan kolaborasi (email dan no telfon) serta juga terhubung oleh class dafatar pembuat karena nama class sama */
+.kolom-footer-link ul .kolom-daftarpembuat ul {
   list-style: none;
   display: flex;
   flex-direction: column;
@@ -808,6 +818,15 @@ untuk sebagai wadah lokasi utama */
   color: #F1F5F9;
   text-decoration: none;
   transition: opacity 0.2s ease;
+}
+
+.kolom-daftarpembuat li{  
+    font-family: 'Poppins', sans-serif;
+    font-weight: 400;
+    font-size: 13px;
+    line-height: 2.0;
+    color: #F1F5F9;
+    list-style: none;
 }
 
 
