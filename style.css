@@ -587,6 +587,243 @@ body {
 }
 
 
+/* styling untuk bagian lokasi */
+
+/* agar keseluruhan proposional ada padding atau jaraknya */
+ .bagian-lokasi{
+  background-color: #FFFFFF;
+  padding: 85px 5% 95px 5%;
+}
+
+untuk sebagai wadah lokasi utama */
+.wadah-lokasi{
+  max-width: 1180px;
+  margin: 0 auto;
+}
+
+/* header meliputi judul dan paragparh di bawahnya */
+.header-lokasi{
+  text-align: center;
+  margin-bottom: 52px;
+}
+ 
+/* untuk bagian judul */
+.judul-lokasi{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 36px;
+  color: #1E293B;
+  margin-bottom: 10px;
+}
+
+
+/* untuk bagian bawahnya */
+.subjudul-lokasi{
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 18px;
+  color: #64748B;
+}
+
+/* untuk grid 3 foto sejajar */
+.grid-tiga-kota {
+  display: flex;
+  gap: 28px;
+}
+
+/* sebagai pembungkus 3 foto dan isinya agar proposional*/
+.kartu-kota {
+  position: relative;
+  flex: 1;
+  height: 360px;
+  border-radius: 26px;
+  overflow: hidden;
+  box-shadow: 0 10px 26px rgba(0, 0, 0, 0.1);
+}
+
+
+/* agar menghasilkan efek blur */
+.efek-blur-bawah {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 65%;
+  /* navground gradient berbayang dengan warna hitam yang mendominasi */
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.78) 0%, rgba(0, 0, 0, 0) 100%);
+  z-index: 1;
+}
+
+/* untuk bagian icon panah menggunakan svg  */
+.tombol-panah-kota {
+  position: absolute;
+  top: 18px;
+  right: 18px;
+  z-index: 2;
+  width: 40px;
+  height: 40px;
+  background-color: #FFFFFF;
+  color: #0F172A;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  /* dengan efek berbayang  */
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  transition: transform 0.2s ease;
+}
+
+/* untuk tulisan di bawah kota agar terlihat enak dan memiliki batas kanan dan kiri */
+.info-bawah-kota {
+  position: absolute;
+  bottom: 22px;
+  left: 22px;
+  right: 22px;
+  z-index: 2;
+  color: #FFFFFF;
+}
+
+/* untuk sub judul kota agar ketebalan nya lebih menonjol*/
+.info-bawah-kota h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 20px;
+  margin-bottom: 4px;
+}
+
+/* untuk keterangan bawah nya tidak terlalu menonjol ketebalannya */
+.info-bawah-kota p {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  line-height: 1.45;
+  color: #F1F5F9;
+  margin-bottom: 8px;
+}
+
+/* untuk list yang berisi di dalam foto */
+.list-kota-utama {
+  padding-left: 16px;
+  font-family: 'Poppins', sans-serif;
+  font-size: 12px;
+  font-weight: 500;
+  color: #FFDD00;
+}
+
+.list-kota-sub {
+  list-style-type: disc;
+  padding-left: 16px;
+  color: #E2E8F0;
+  font-weight: 400;
+}
+
+/* untuk bagian bawah footer */
+
+/* berisikan untuk styling keseluruhan posisi bawhah pada bagian footer */
+.footer-akhir {
+  background-color: #21618C;
+  color: #FFFFFF;
+  padding: 56px 5% 44px 5%;
+}
+
+/* sebagai wadah pembungkus agar setiap elemnt berjarak dengan ukuran yang pas */
+.wadah-footer-akhir {
+  max-width: 1180px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 48px;
+}
+/* untuk bagian brand kiri khususnya RuangGerak */
+.brand-footer {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-weight: 500;
+  font-size: 46px;
+  line-height: 1.15;
+  color: #FFFFFF;
+  margin-bottom: 18px;
+}
+/* untuk span nya posisi nya berbeda karena tagline utama nya kota jakarta jadi lebih menonjol */
+.brand-footer span {
+  display: inline-block;
+  /* agar kekiri */
+  margin-left: 95px;
+  color: #FFDD00;
+}
+
+
+/* agar penamaan hasil pengerjaan kekiri agar tidak sejajar karena agar enak di lihat dan selaras dengan span jakarta */
+.credit-fik {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 14px;
+  color: #FFFFFF;
+  margin-left: 135px;
+  margin-bottom: 14px;
+}
+/* agar font unj nya kuning mengikuti logo unj */
+.credit-fik span {
+  color: #FFDD00;
+}
+/* untuk teks copyright dengan menggunakan garis bawah atau underline */
+.teks-copyright {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 500;
+  font-size: 15px;
+  color: #FFFFFF;
+  margin-left: 36px;
+  /* garis bawah  */
+  text-decoration: underline;
+}
+/* footer bagian kanan */
+.footer-kanan {
+  display: flex;
+  gap: 64px;
+  padding-top: 8px;
+}
+/* untuk tagline social media dan kolaborasi (judul) */
+.kolom-footer-link h3 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 18px;
+  color: #FFFFFF;
+  margin-bottom: 18px;
+}
+
+/* untuk isi dari masing masing footwe seperti sosmed(ig) dan kolaborasi (email dan no telfon) */
+.kolom-footer-link ul {
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+/* untuk link di bawahnya agar garis bawah tidak terlihan text-decoration menjadi none */
+.kolom-footer-link a {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 300;
+  font-size: 15px;
+  color: #F1F5F9;
+  text-decoration: none;
+  transition: opacity 0.2s ease;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
